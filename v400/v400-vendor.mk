@@ -18,6 +18,7 @@
 
 PRODUCT_COPY_FILES += \
     vendor/lge/v400/proprietary/bin/thermal-engine:system/bin/thermal-engine \
+    vendor/lge/v400/proprietary/bin/sensors.qcom:system/bin/sensors.qcom \
     vendor/lge/v400/proprietary/vendor/lib/libthermalclient.so:system/vendor/lib/libthermalclient.so \
     vendor/lge/v400/proprietary/vendor/lib/libthermalioctl.so:system/vendor/lib/libthermalioctl.so \
     vendor/lge/v400/proprietary/vendor/lib/libdiag.so:system/vendor/lib/libdiag.so \
@@ -25,7 +26,7 @@ PRODUCT_COPY_FILES += \
     vendor/lge/v400/proprietary/vendor/lib/libidl.so:system/vendor/lib/libidl.so \
     vendor/lge/v400/proprietary/vendor/lib/libqmi.so:system/vendor/lib/libqmi.so \
     vendor/lge/v400/proprietary/vendor/lib/libqmi_cci.so:system/vendor/lib/libqmi_cci.so \
-    vendor/lge/v400/proprietary/vendor/lib/libqmi_client_qmux.so:system/vendor/lib/libqmi_client_qmux.so \
+    vendor/lge/v400/proprietary/vendor/lib/libqmi_client_qmux.so:system/vendor/lib/libqmi_client_qmux.so.phase0b \
     vendor/lge/v400/proprietary/vendor/lib/libqmi_common_so.so:system/vendor/lib/libqmi_common_so.so \
     vendor/lge/v400/proprietary/vendor/lib/libqmi_csi.so:system/vendor/lib/libqmi_csi.so \
     vendor/lge/v400/proprietary/vendor/lib/libqmi_encdec.so:system/vendor/lib/libqmi_encdec.so \

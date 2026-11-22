@@ -135,7 +135,6 @@ PRODUCT_COPY_FILES += \
     vendor/lge/v4xx-common/proprietary/bin/mpdecision:system/bin/mpdecision \
     vendor/lge/v4xx-common/proprietary/vendor/lib/libqc-opt.so:system/vendor/lib/libqc-opt.so \
     vendor/lge/v4xx-common/proprietary/bin/irsc_util:system/bin/irsc_util \
-    vendor/lge/v4xx-common/proprietary/bin/sensors.qcom:system/bin/sensors.qcom \
     vendor/lge/v4xx-common/proprietary/vendor/lib/hw/sensors.msm8226.so:system/vendor/lib/hw/sensors.msm8226.so \
     vendor/lge/v4xx-common/proprietary/vendor/lib/libbmc050.so:system/vendor/lib/libbmc050.so \
     vendor/lge/v4xx-common/proprietary/vendor/lib/libsensor1.so:system/vendor/lib/libsensor1.so \

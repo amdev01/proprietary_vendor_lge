@@ -18,6 +18,7 @@
 
 PRODUCT_COPY_FILES += \
     vendor/lge/v490/proprietary/bin/thermal-engine:system/bin/thermal-engine \
+    vendor/lge/v490/proprietary/bin/sensors.qcom:system/bin/sensors.qcom \
     vendor/lge/v490/proprietary/vendor/lib/libthermalclient.so:system/vendor/lib/libthermalclient.so \
     vendor/lge/v490/proprietary/vendor/lib/libthermalioctl.so:system/vendor/lib/libthermalioctl.so \
     vendor/lge/v490/proprietary/etc/firmware/venus.b00:system/etc/firmware/venus.b00 \
