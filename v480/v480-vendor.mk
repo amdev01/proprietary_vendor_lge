@@ -19,6 +19,8 @@
 PRODUCT_COPY_FILES += \
     vendor/lge/v480/proprietary/bin/thermal-engine:system/bin/thermal-engine \
     vendor/lge/v480/proprietary/bin/sensors.qcom:system/bin/sensors.qcom \
+    vendor/lge/v480/proprietary/etc/sensor_def_qcomdev.conf:system/etc/sensor_def_qcomdev.conf \
+    vendor/lge/v480/proprietary/etc/sensor_def_lge_common.conf:system/etc/sensor_def_lge_common.conf \
     vendor/lge/v480/proprietary/vendor/lib/libthermalclient.so:system/vendor/lib/libthermalclient.so \
     vendor/lge/v480/proprietary/vendor/lib/libthermalioctl.so:system/vendor/lib/libthermalioctl.so \
     vendor/lge/v480/proprietary/vendor/lib/libdiag.so:system/vendor/lib/libdiag.so \
