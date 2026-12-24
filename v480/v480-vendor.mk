@@ -33,6 +33,12 @@ PRODUCT_COPY_FILES += \
     vendor/lge/v480/proprietary/vendor/lib/libqmi_csi.so:system/vendor/lib/libqmi_csi.so \
     vendor/lge/v480/proprietary/vendor/lib/libqmi_encdec.so:system/vendor/lib/libqmi_encdec.so \
     vendor/lge/v480/proprietary/vendor/lib/libqmiservices.so:system/vendor/lib/libqmiservices.so \
+    vendor/lge/v480/proprietary/bin/qmuxd:system/bin/qmuxd \
+    vendor/lge/v480/proprietary/bin/rmt_storage:system/bin/rmt_storage \
+    vendor/lge/v480/proprietary/vendor/lib/libdsi_netctrl.so:system/vendor/lib/libdsi_netctrl.so \
+    vendor/lge/v480/proprietary/vendor/lib/libqdi.so:system/vendor/lib/libqdi.so \
+    vendor/lge/v480/proprietary/vendor/lib/libnetmgr.so:system/vendor/lib/libnetmgr.so \
+    vendor/lge/v480/proprietary/vendor/lib/libdsnetutils.so:system/vendor/lib/libdsnetutils.so \
     vendor/lge/v480/proprietary/etc/firmware/venus.b00:system/etc/firmware/venus.b00 \
     vendor/lge/v480/proprietary/etc/firmware/venus.b01:system/etc/firmware/venus.b01 \
     vendor/lge/v480/proprietary/etc/firmware/venus.b02:system/etc/firmware/venus.b02 \
